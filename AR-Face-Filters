@@ -1,0 +1,91 @@
+
+print("=" * 40)
+print("       AR FACE FILTER APPLICATION")
+print("=" * 40)
+print("\nWelcome to AR Face Filters!")
+print("\nAvailable Filters:")
+print("1. Sunglasses")
+print("2. Moustache")
+print("3. Crown")
+print("4. Funny Face")
+print("5. Remove Filter")
+choice = input("\nSelect a filter (1-5): ")
+filters = {
+    "1": "Sunglasses",
+    "2": "Moustache",
+    "3": "Crown",
+    "4": "Funny Face",
+    "5": "No Filter"
+}
+if choice in filters:
+    selected = filters[choice]
+    print("\nFace Detection Started...")
+    print("Face Detected Successfully!")
+    print("\nApplying AR Filter...")
+    print("Selected Filter:", selected)
+    if choice == "1":
+        print("""
+          ___________
+         /  O     O  \\
+        |   SUNGLASSES |
+         \\___________/
+             FACE
+        """)
+    elif choice == "2":
+        print("""
+             _____
+            (o   o)
+              ---
+           \\_______/
+          MUSTACHE
+        """)
+    elif choice == "3":
+        print("""
+              /\\
+             /  \\
+            /____\\
+            |FACE|
+        """)
+    elif choice == "4":
+        print("""
+            ^     ^
+           (o)   (o)
+              ---
+            \\_____/
+          FUNNY FACE
+        """)
+    else:
+        print("All filters removed!")
+    print("\nAR Filter Applied Successfully!")
+    print("Thank you for using AR Face Filters!")
+else:
+    print("Invalid choice. Please try again.")
+
+    OUTPUT:
+    Welcome to AR Face Filters!
+
+Available Filters:
+1. Sunglasses
+2. Moustache
+3. Crown
+4. Funny Face
+5. Remove Filter
+
+Select a filter (1-5): 1
+
+Face Detection Started...
+Face Detected Successfully!
+
+Applying AR Filter...
+Selected Filter: Sunglasses
+
+          ___________
+         /  O     O  \
+        |   SUNGLASSES |
+         \___________/
+             FACE
+        
+
+AR Filter Applied Successfully!
+Thank you for using AR Face Filters!
+
